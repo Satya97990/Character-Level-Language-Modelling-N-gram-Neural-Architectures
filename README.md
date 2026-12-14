@@ -2,6 +2,8 @@
 
 Character-level language models built from scratch — Unigram, Bigram & Trigram with Laplace/interpolation smoothing, a PyTorch FNN-LM (Bengio et al., 2003) with character embeddings, and an RNN-LM with tied weights. Includes evaluation via perplexity, KL divergence & prefix-conditioned name generation.
 
+> **Coursework note:** This project was done for the course **DS 207: Introduction to NLP**, taught by **Prof. Danish Pruthi**, at the **Indian Institute of Science (IISc), Bengaluru**.
+
 ---
 
 ## Table of Contents
